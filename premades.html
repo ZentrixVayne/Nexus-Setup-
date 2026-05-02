@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premades - Nexus Setups</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">NEXUS SETUPS</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="premades.html" class="nav-link active">Premades</a></li>
+                <li><a href="plugins.html" class="nav-link">Plugins</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="https://discord.gg/5w3zHjW7kY" target="_blank" class="btn btn-discord-nav">Join Discord</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title fade-in">Minecraft Premades</h1>
+            <p class="page-subtitle fade-in">Browse our collection of ready-to-use Minecraft server setups</p>
+        </div>
+    </section>
+
+    <!-- Filters and Search -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="search-bar">
+                <input type="text" id="premadeSearch" placeholder="Search premades..." class="search-input">
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="bedwars">BedWars</button>
+                <button class="filter-btn" data-filter="skywars">SkyWars</button>
+                <button class="filter-btn" data-filter="duels">Duels</button>
+                <button class="filter-btn" data-filter="other">Other Minigames</button>
+                <button class="filter-btn" data-filter="free">Free</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premades Grid -->
+    <section class="premades-section">
+        <div class="container">
+            <div class="premades-grid" id="premadesList">
+                
+                <!-- 
+                ═══════════════════════════════════════════════════════════════
+                HOW TO ADD A NEW PREMADE:
+                
+                1. Copy this entire card template below
+                2. Change these values:
+                   - data-category: bedwars, skywars, duels, or other
+                   - data-price: free or premium
+                   - category-badge text: BedWars, SkyWars, Duels, or Other Minigames
+                   - premade-title: Your premade name
+                   - premade-description: Your description
+                   - version-tag: Minecraft version (e.g., 1.8.8, 1.16.5, 1.20.1)
+                   - price-badge: free or premium (also change class)
+                   - feature-item: List your features
+                   - Download link
+                   - YouTube link
+                
+                3. JavaScript will automatically detect and filter it!
+                4. The category badge will automatically match data-category
+                ═══════════════════════════════════════════════════════════════
+                -->
+
+                <!-- EXAMPLE PREMADE CARD - Copy this to add more -->
+                <div class="premade-card-full" data-category="bedwars" data-price="free">
+                    <div class="premade-image">
+                        <div class="image-placeholder bedwars-bg"></div>
+                        <span class="category-badge">BedWars</span>
+                    </div>
+                    <div class="premade-content">
+                        <h3 class="premade-title">BedWars Complete Setup</h3>
+                        <p class="premade-description">Professional BedWars server setup with all essential features and configurations ready to launch.</p>
+                        <div class="premade-meta">
+                            <span class="version-tag">1.8.8</span>
+                            <span class="price-badge free">Free</span>
+                        </div>
+                        <div class="features-list">
+                            <div class="feature-item">✓ Fully configured lobby</div>
+                            <div class="feature-item">✓ Multiple arenas included</div>
+                            <div class="feature-item">✓ Custom shop GUI</div>
+                            <div class="feature-item">✓ Animated scoreboard</div>
+                            <div class="feature-item">✓ Team system</div>
+                            <div class="feature-item">✓ Generator upgrades</div>
+                        </div>
+                        <div class="premade-buttons">
+                            <a href="https://discord.gg/5w3zHjW7kY" target="_blank" class="btn btn-small btn-primary">Download on Discord</a>
+                            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="btn btn-small btn-secondary">YouTube Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">NEXUS SETUPS</h3>
+                    <p class="footer-tagline">Build less. Play more.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="premades.html">Premades</a></li>
+                        <li><a href="plugins.html">Plugins</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4 class="footer-heading">Community</h4>
+                    <a href="https://discord.gg/5w3zHjW7kY" target="_blank" class="footer-discord-link">Join our Discord</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nexus Setups. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

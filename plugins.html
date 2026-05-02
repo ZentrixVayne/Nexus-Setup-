@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plugins - Nexus Setups</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo"><span class="logo-text">NEXUS SETUPS</span></div>
+            <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="premades.html" class="nav-link">Premades</a></li>
+                <li><a href="plugins.html" class="nav-link active">Plugins</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="https://discord.gg/5w3zHjW7kY" target="_blank" class="btn btn-discord-nav">Join Discord</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title fade-in">Plugin Showcase</h1>
+            <p class="page-subtitle fade-in">Explore our curated collection of Minecraft plugins and resources</p>
+        </div>
+    </section>
+
+    <section class="filters-section">
+        <div class="container">
+            <div class="search-bar">
+                <input type="text" id="pluginSearch" placeholder="Search plugins..." class="search-input">
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="free-resources">Free Plugin Resources</button>
+                <button class="filter-btn" data-filter="hypixel">Hypixel Style Plugins</button>
+                <button class="filter-btn" data-filter="minigames">Minigames Plugins</button>
+                <button class="filter-btn" data-filter="utilities">Utilities</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="premades-section">
+        <div class="container">
+            <div class="premades-grid" id="pluginsList">
+                
+                <!-- 
+                ═══════════════════════════════════════════════════════════════
+                HOW TO ADD A NEW PLUGIN:
+                
+                1. Copy this entire card template below
+                2. Change these values:
+                   - data-category: hypixel, minigames, utilities, or free-resources
+                   - category-badge text: Hypixel Style, Minigames, Utilities, or Free Resources
+                   - premade-title: Your plugin name
+                   - premade-description: Your description
+                   - version-tag: Compatible versions (e.g., 1.8+, 1.16.5+)
+                   - feature-item: List your features
+                   - View Plugin link
+                   - YouTube link
+                
+                3. JavaScript will automatically detect and filter it!
+                4. The category badge will automatically match data-category
+                ═══════════════════════════════════════════════════════════════
+                -->
+
+                <!-- EXAMPLE PLUGIN CARD - Copy this to add more -->
+                <div class="premade-card-full" data-category="hypixel">
+                    <div class="premade-image">
+                        <div class="image-placeholder plugin-bg-1"></div>
+                        <span class="category-badge">Hypixel Style</span>
+                    </div>
+                    <div class="premade-content">
+                        <h3 class="premade-title">Advanced Lobby System</h3>
+                        <p class="premade-description">Complete lobby core plugin with Hypixel-inspired features including NPCs, holograms, and custom menus.</p>
+                        <div class="premade-meta"><span class="version-tag">1.8.8+</span></div>
+                        <div class="features-list">
+                            <div class="feature-item">✓ Custom join messages</div>
+                            <div class="feature-item">✓ Animated scoreboard</div>
+                            <div class="feature-item">✓ Interactive menus</div>
+                            <div class="feature-item">✓ NPC support</div>
+                            <div class="feature-item">✓ Hologram displays</div>
+                            <div class="feature-item">✓ Hotbar items</div>
+                        </div>
+                        <div class="premade-buttons">
+                            <a href="https://discord.gg/5w3zHjW7kY" target="_blank" class="btn btn-small btn-primary">Get on Discord</a>
+                            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="btn btn-small btn-secondary">YouTube Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">NEXUS SETUPS</h3>
+                    <p class="footer-tagline">Build less. Play more.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="premades.html">Premades</a></li>
+                        <li><a href="plugins.html">Plugins</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4 class="footer-heading">Community</h4>
+                    <a href="https://discord.gg/5w3zHjW7kY" target="_blank" class="footer-discord-link">Join our Discord</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nexus Setups. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
